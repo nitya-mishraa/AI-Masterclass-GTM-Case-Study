@@ -1,7 +1,7 @@
 # 🚀 ET AI Masterclass Launch Strategy
 ### Designing a High-Commitment Learning Funnel
 
-> A Product Management case study focused on designing a launch strategy for an AI Masterclass targeted at business professionals. This project combines Go-To-Market planning, product thinking, funnel optimization, behavioral psychology, analytics, and AI-assisted workflows to improve learner commitment, attendance, engagement, and paid conversions.
+> A Product Management project exploring the launch strategy for an AI Masterclass aimed at business professionals. The project focuses on Go-To-Market planning, funnel optimization, product thinking, and growth strategies to improve learner engagement and paid conversions.
 
 ---
 
@@ -195,37 +195,10 @@ Recommend learning paths based on assessment performance.
 - AI-Assisted Product Design
 - Prompt Engineering
 
----
 
-# 📂 Repository Structure
-
-```
-ET-AI-Masterclass-Launch-Strategy/
-│
-├── README.md
-├── ET_AI_Masterclass_Launch_Strategy.pdf
-│
-├── assets/
-│   ├── page1.png
-│   ├── page2.png
-
-
-```
 
 ---
 
-# 📷 Project Preview
-
-Add screenshots of the final strategy document here.
-
-Example:
-
-- Page 1
-- Page 2
-- Learning Funnel
-- AI Readiness Flow
-
----
 
 # 🎓 Key Learnings
 
@@ -251,10 +224,12 @@ Technical Product Analyst | Product Strategy | Business Intelligence
 
 📧 sdonityamishra@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/nitya-mishra-26612b284
+🔗 [LinkedIn](https://linkedin.com/in/nitya-mishra-26612b284)
 
-💻 GitHub: https://github.com/nitya-mishraa
+💻 [GitHub](https://github.com/nitya-mishraa)
 
 ---
 
-⭐ If you found this case study interesting, feel free to connect or share your feedback.
+Thank you for exploring this Product Management case study.
+
+Feedback and suggestions are always welcome.
